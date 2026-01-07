@@ -10,7 +10,7 @@ public class JdbcConnection {
 
     private static final String URL = "jdbc:mysql://localhost:3306/jdbc-a10";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "Aman@124421";
+    private static final String PASSWORD = "root";
 
     public static Connection getJdbcConnection() {
         try {
